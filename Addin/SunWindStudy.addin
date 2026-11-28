@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RevitAddIns>
+  <AddIn Type="Application">
+    <Name>Sun &amp; Wind Study</Name>
+    <Assembly>SunWindStudy.dll</Assembly>
+    <AddInId>26c8f846-cb76-4868-baf8-004cd432ac13</AddInId>
+    <FullClassName>SunWindStudy.Ribbon</FullClassName>
+    <VendorId>SWST</VendorId>
+    <VendorDescription>Sun &amp; Wind Study</VendorDescription>
+  </AddIn>
+  <AddIn Type="Command">
+    <Text>Create Sun &amp; Wind Sample</Text>
+    <Assembly>SunWindStudy.dll</Assembly>
+    <AddInId>91cdbd5c-2f8a-4bf9-93f2-34ef40557784</AddInId>
+    <FullClassName>SunWindStudy.CreateSample</FullClassName>
+    <VendorId>SWST</VendorId>
+    <VendorDescription>Sun &amp; Wind Study</VendorDescription>
+  </AddIn>
+</RevitAddIns>
