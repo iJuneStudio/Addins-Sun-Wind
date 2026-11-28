@@ -1,0 +1,7 @@
+PASS Revit version check
+PASS Installer window and buttons
+PASS Install writes both absolute manifest paths and the verified DLL
+PASS Upgrade keeps neighboring files
+PASS Reinstall leaves no stage files
+PASS Uninstall is repeatable and scoped
+PASS Failed manifest commit restores the previous DLL

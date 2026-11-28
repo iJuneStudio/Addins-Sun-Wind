@@ -1,0 +1,72 @@
+PASS pasted decimal coordinates
+PASS invalid coordinate rejection
+PASS named KML point list
+PASS 27.5-degree clockwise rotation
+PASS inverse transform and relocated pivot
+PASS A remains original
+PASS full turn
+PASS from North moves South; from West follows model East
+PASS Thailand seasonal boundary 2/14
+PASS Thailand seasonal boundary 2/15
+PASS Thailand seasonal boundary 5/14
+PASS Thailand seasonal boundary 5/15
+PASS Thailand seasonal boundary 10/14
+PASS Thailand seasonal boundary 10/15
+PASS Thailand seasonal boundary 12/31
+PASS Thailand seasonal boundary 1/1
+PASS explicit season independent of sun date
+PASS all three preset inlet directions are from-to True North
+PASS Bangkok afternoon and midnight sun
+PASS shared True North rotates sun direction
+PASS authentic Bangkok TMYx metadata and record count
+PASS EPW time bin, wind source and measured speed
+PASS missing TMY leap date is unavailable
+PASS window admits direct beam and adjacent opaque wall blocks
+PASS section finds actual glazing intersection
+PASS window projects onto enclosed floor
+PASS moving section finds opaque facade
+PASS opaque wall leaves the selected floor edge unlit
+PASS changing pivot preserves the existing building pose
+PASS subsequent rotation holds the selected building corner fixed
+PASS A/B shadows use the rotated obstruction geometry
+PASS time changes sampled shadow
+PASS no direct sun or solar shadows at night
+33 checks passed.
+PASS true north labels from and toward with wraparound
+PASS arrowheads follow local tangent through bends and reversals
+PASS reversing trace reverses arrow direction
+PASS CFD empty tunnel preserves a uniform inlet
+PASS CFD solid cells are impermeable
+PASS CFD slows flow behind a square obstacle
+PASS CFD bypasses both sides of a square obstacle
+PASS cancellable solver
+PASS section fills only cut walls and leaves the opening clear
+PASS open edge does not fill the room
+D3Q19 box solve in 1.13 s.
+PASS D3Q19 cube is impermeable and free stream is present
+PASS D3Q19 gives upward velocity in front of an obstacle
+PASS D3Q19 produces a slower wake behind the cube
+Open traces: 28 (26 through)
+PASS open opposed windows produce a west-to-east path through the room
+PASS reversing the inlet reverses an entry-to-exit trajectory
+PASS displayed indoor traces do not cross a mesh barrier
+PASS closed thin glass blocks indoor flow
+PASS thin internal partition blocks the cross-building trajectory
+PASS closing the outlet removes the cross-building path
+PASS existing wall cut is preserved and a solid host is identified for the fallback
+PASS estimated host opening clears only its width and height
+PASS a modeled-closed door and window pass wind through the separate analysis geometry
+PASS original closed glazing is preserved for the rendered model and solar
+PASS exterior CFD does not apply the opening assumption
+PASS opening positions and axes follow the A/B orientation
+PASS opening-focused seeding resolves indoor flow in rotated option B
+PASS purple dashed indoor paths in the actual WPF plan (7081 pixels)
+PASS Settings date preview, season override, hourly EPW and CFD inlet provenance
+PASS rapid time and section requests cancel old work and publish the exact latest result
+Example A/B solve in 1.83 s.
+PASS a computed path rises above the roof within the rotated building footprint
+PASS model tunnel A=38 paths and B=38 paths at same inlet, with distinct wakes
+PASS native WPF render models include 132 local 3D flow arrows in B
+PASS animated particle position and orientation follow 3D flow
+PASS rendered cut geometry with hatched solids
+PASS WPF layout, expand, compare, shared section cut and clamp, Play, downwind streamlines and render
